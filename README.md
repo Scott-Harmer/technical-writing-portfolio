@@ -1,184 +1,127 @@
-# Technical Writing & Learning Development Portfolio
+# Scott Harmer: technical writing portfolio
 
-I enjoy solving communication problems: understanding complex information, identifying what people need to know, and finding the clearest way to explain it.
+**Technical writer and editor specialising in clear, consistent documentation for international and non-native English readers.**
 
-My approach combines analytical thinking, structured communication, problem-solving and an understanding of how people learn. I've developed these skills through technical documentation review, commercial editing, B2B client engagement and more than 25 years in education and training.
+| | |
+|---|---|
+| **Certification** | Technical Communicator (tekom) – Professional Level, ISO/IEC 17024-certified (2026). Application areas: software documentation, and consumer and industrial goods. |
+| **Training** | TCTrainNet Professional, nine-month course (tcworld, 2026) · DITA Certificate (Parson Europe e-learning AG, 2026) |
+| **Current work** | Information Quality Reviewer at micro1 (contract): reviewing and editing AI training data |
+| **Background** | 23 years in international education, including designing syllabuses, tests and procedures for seven sites |
+| **Contact** | [LinkedIn](https://www.linkedin.com/in/scott-harmer-writer/) (CV available on my profile) |
 
-My experience includes working directly with business clients to identify requirements, develop tailored solutions and coordinate their delivery. I've also designed and standardised learning programmes, led academic operations across multiple locations and collaborated with specialists to improve information quality.
-
-Formal qualifications in technical communication, structured authoring and instructional practice complement this experience.
-
-I bring a systematic, practical and audience-focused approach to my work. Whether I'm reviewing technical documentation, developing instructions or designing learning materials, my aim is to produce information that meets user needs while supporting business objectives.
-
-**This portfolio brings together two complementary areas of professional expertise: Technical Writing & Documentation and Learning & Development.**
-
-## Explore My Work
-
-### [Part 1: Technical Writing and Documentation](#portfolio-technical-writing)
-
-Information architecture, DITA/XML, API documentation, UX writing, troubleshooting, technical procedures and safety-focused documentation.
-
-### [Part 2: Learning and Development](#portfolio-learning-development)
-
-Academic leadership, B2B training, curriculum design, instructional design, Articulate Rise 360, video production, microlearning and academic editing.
+All projects below are self-directed portfolio work unless marked as client work. Fictional products and draft documents are labelled as such.
 
 ---
 
 <a id="portfolio-technical-writing"></a>
 
-## Part 1: Technical Writing and Documentation
+## Selected projects
 
-### 1. Information Product Review & DITA/XML
+### 1. Information product case study (DITA/XML)
 
-A comprehensive review and restructuring of an audio-visual annotation information product within an AI data workflow.
+Restructured a subject-matter expert's AI training data from three broad sound categories into 11, which then passed quality control with no further structural changes. The case study documents the review, the taxonomy and metadata decisions, and the structured DITA/XML source.
 
-The project brings together information architecture, taxonomy and classification decisions, metadata, editorial quality assurance and structured DITA/XML authoring.
+- **Shows:** information architecture, taxonomy, metadata, technical editing, structured authoring
+- **Standards and tools:** OASIS DITA, built and published as HTML5 with DITA Open Toolkit 4.4.1
 
-The DITA documentation was tested with DITA Open Toolkit 4.4.1 and successfully published as HTML5.
+[Project overview](information-product-case-study/) · [Case study (PDF)](information-product-case-study/information-product-case-study.pdf) · [DITA map](information-product-case-study/case-study.ditamap) · [DITA source](information-product-case-study/case-study.dita)
 
-**Skills:** Information architecture, taxonomy, metadata, DITA/XML, technical editing, structured authoring, quality assurance.
+### 2. API documentation (OpenAPI 3.1)
 
-[Project overview](information-product-case-study/) · [Project PDF](information-product-case-study/information-product-case-study.pdf) · [DITA map](information-product-case-study/case-study.ditamap) · [DITA/XML source](information-product-case-study/case-study.dita)
+Documented five operations of a **fictional** task-management REST API in a docs-as-code workflow, validated with no errors or warnings and published as an interactive reference.
 
-### 2. API Documentation
+- **Shows:** API reference documentation, docs-as-code, specification-driven content, validation
+- **Standards and tools:** OpenAPI Specification 3.1 · YAML and JSON · Redocly CLI · GitHub and GitHub Pages
 
-A docs-as-code project using OpenAPI 3.1, JSON, GitHub and Redocly CLI.
+[Interactive API reference](https://scott-harmer.github.io/technical-writing-portfolio/api-documentation/api-reference.html) · [Project overview](api-documentation/) · [Case study (PDF)](api-documentation/api-documentation-case-study.pdf) · [OpenAPI source](api-documentation/openapi/openapi.yaml)
 
-The project connects machine-readable API specifications, validation and rendered developer documentation, demonstrating how technical accuracy, structured content and documentation workflows support developer experience.
+### 3. Industrial pump maintenance manual
 
-**Skills:** API documentation, OpenAPI, docs-as-code, JSON, validation, developer documentation.
+Wrote a 14-page maintenance manual for a **fictional** centrifugal pump, with DANGER to NOTICE safety messages, and an EU editorial version adding document control and flags for data awaiting engineering validation.
 
-[Project overview](api-documentation/) · [Project PDF](api-documentation/api-documentation-case-study.pdf) · [OpenAPI source](api-documentation/openapi/openapi.yaml) · [Interactive API reference](https://scott-harmer.github.io/technical-writing-portfolio/api-documentation/api-reference.html)
+- **Shows:** procedural writing, safety messages, technical editing, document control, identifying information gaps
+- **Standards and tools:** four-level signal-word hierarchy (DANGER, WARNING, CAUTION, NOTICE) · ISO 7010-style safety symbols · plain-language principles (no formal ASD-STE100 compliance claim)
 
-### 3. UX & UI Writing
+[Project overview and both manuals](industrial-pump-maintenance/)
 
-Product-content examples focused on clear messaging, information hierarchy and user-centred communication.
+### 4. Standard operating procedure for CPAP equipment
 
-The Relay landing page demonstrates value-proposition writing, benefit-led feature copy, calls to action, reassurance copy and FAQs for a B2B workflow platform.
+Wrote a four-page **draft** for hospital technicians handling returned CPAP devices, with stop-work instructions, component-routing tables and record-keeping steps. A separate case study explains the writing decisions. Not approved for clinical use.
 
-**Skills:** UX writing, product messaging, microcopy, plain language, information hierarchy, audience-focused communication.
+- **Shows:** safety-focused procedures, decision tables, stop-work conditions, document control
+- **Standards and tools:** short, action-led steps informed by ASD-STE100 principles (no formal compliance claim)
 
-[Project overview](ux-ui-writing/) · [Relay landing page PDF](ux-ui-writing/relay-landing-page.pdf)
+[Project overview, procedure and case study](airsense-10-sop/)
 
-### 4. Microsoft Teams Troubleshooting Guide
+### 5. Microsoft Teams troubleshooting guide
 
-An illustrated, seven-page guide addressing microphone and camera problems on Windows 11 and macOS.
+Wrote an illustrated, seven-page guide that helps employees fix microphone and camera problems on Windows 11 and macOS before contacting IT support.
 
-The guide organises multiple potential causes into a logical troubleshooting sequence, supported by visual guidance, concise instructions and controlled-language principles that improve clarity and consistency.
+- **Shows:** troubleshooting sequences, cross-platform instructions, annotated screenshots
+- **Standards and tools:** controlled-language principles informed by ASD-STE100 (no formal compliance claim)
 
-**Skills:** Troubleshooting, procedural writing, cross-platform documentation, visual communication, information sequencing.
+[Project overview](microsoft-teams-troubleshooting/) · [Troubleshooting guide (PDF)](microsoft-teams-troubleshooting/teams-troubleshooting-guide.pdf) · [Case study (PDF)](microsoft-teams-troubleshooting/teams-project-case-study.pdf)
 
-[Project overview](microsoft-teams-troubleshooting/) · [Troubleshooting guide](microsoft-teams-troubleshooting/teams-troubleshooting-guide.pdf) · [Project analysis](microsoft-teams-troubleshooting/teams-project-case-study.pdf)
+### 6. UX writing: Relay landing page
 
-### 5. Industrial Pump Maintenance Documentation
+Wrote landing page copy for Relay, a **fictional** B2B workflow automation product: value proposition, benefit-led features, calls to action, reassurance copy and FAQs.
 
-Two complementary 14-page technical documentation deliverables: a working maintenance manual and an EU-focused editorial reconstruction.
+- **Shows:** UX writing, product messaging, microcopy, information hierarchy, plain language
 
-The project demonstrates the development and refinement of technical procedures, including maintenance sequencing, safety communication, document control, identification of information gaps and validation planning.
+[Project overview](ux-ui-writing/) · [Landing page (PDF)](ux-ui-writing/relay-landing-page.pdf)
 
-**Skills:** Technical writing, technical editing, procedural documentation, safety communication, document control, editorial quality assurance.
+### 7. Ukraine education industry report: research and structured publishing
 
-[Project overview and documents](industrial-pump-maintenance/)
+**Client work (2021).** Researched and wrote a 45-page market report for a private client evaluating investment in international education in Kyiv. Later converted the report to DITA/XML and DocBook 5.0 and published it as HTML5. The findings reflect the market in 2021.
 
-### 6. AirSense 10 CPAP Equipment SOP
+- **Shows:** long-form research writing, information design, structured authoring, schema validation
+- **Standards and tools:** OASIS DITA (bookmap), built with DITA Open Toolkit 4.4.1 · DocBook 5.0, validated against the official RELAX NG schema with `xmllint` · HTML5
 
-A four-page standard operating procedure for hospital technicians handling returned CPAP equipment, accompanied by a detailed technical writing project analysis.
+[Read the HTML5 report](https://scott-harmer.github.io/technical-writing-portfolio/ukraine-education-industry-report/ukraine-report-html5/index.html) · [Project overview](ukraine-education-industry-report/) · [Original report (PDF)](ukraine-education-industry-report/ukraine-education-report-2021.pdf) · [DITA bookmap](ukraine-education-industry-report/ukraine_education_report.ditamap) · [DocBook 5.0 XML](ukraine-education-industry-report/ukraine_education_report_docbook.xml)
 
-The documentation demonstrates safety-focused procedural structure, component-routing decisions, stop-work instructions and document control.
+### 8. Academic editing: doctoral thesis
 
-**Skills:** SOP writing, safety communication, procedural sequencing, technical documentation, document control.
+**Client work.** Edit a three-paper doctoral thesis on corporate governance in a four-year collaboration, focusing on argument clarity, cohesion and terminology consistency, with APA 7 citation checks and queries to the author. The sample is anonymised.
 
-[Project overview and documents](airsense-10-sop/)
+- **Shows:** substantive editing, editorial judgement, terminology consistency, author collaboration
+- **Standards and tools:** APA 7th edition · Microsoft Word tracked changes
 
-### 7. Ukraine Education Industry Report — Research & Strategic Communication
+[Project overview](academic-editing/) · [Annotated sample (PDF)](academic-editing/academic-editing-annotated-sample.pdf) · [Editing explainer (PDF)](academic-editing/academic-editing-explainer.pdf) · [Tracked changes (DOCX)](academic-editing/academic-editing-tracked-changes.docx)
 
-A 45-page strategic report prepared for a private client evaluating investment opportunities in international education in Kyiv.
+---
 
-The work integrates market and regulatory research, competitor comparisons, financial projections, risk analysis and an exploratory survey of 23 parents into a decision-focused report with a supporting research annex.
+## Standards and specifications used
 
-The project demonstrates the synthesis of complex evidence, communication of uncertainty and presentation of findings to support strategic decision-making.
+| Standard or specification | How it is used | Projects |
+|---|---|---|
+| OASIS DITA | Topic-based structured authoring, maps and bookmaps | 1, 7 |
+| OpenAPI Specification 3.1 | Machine-readable API description and generated reference | 2 |
+| DocBook 5.0 and RELAX NG | Structured book markup, validated against the official schema | 7 |
+| ASD-STE100 Simplified Technical English | Principles applied to procedures; no formal compliance claim is made | 3, 4, 5 |
+| Signal-word hierarchy and ISO 7010-style symbols | Graded safety messages and safety symbols | 3 |
+| HTML5 | Published output from DITA and OpenAPI sources | 1, 2, 7 |
+| APA 7th edition | Citation checking in academic editing | 8 |
 
-The report was also converted into structured DITA/XML and DocBook 5.0 documentation, demonstrating XML authoring, publication structure, schema validation and HTML5 publishing.
+## Tools
 
-The DITA documentation was built using DITA Open Toolkit 4.4.1 with validation enabled, and the DocBook XML passed formal RELAX NG schema validation using `xmllint`.
-
-**Skills:** Research synthesis, strategic reporting, financial information design, risk communication, evidence-based recommendations, DITA/XML, DocBook 5, structured authoring, schema validation, HTML5 publishing.
-
-[Read the HTML5 report](https://scott-harmer.github.io/technical-writing-portfolio/ukraine-education-industry-report/ukraine-report-html5/index.html) · [Project overview](ukraine-education-industry-report/) · [Full report PDF](ukraine-education-industry-report/ukraine-education-report-2021.pdf) · [DITA bookmap](ukraine-education-industry-report/ukraine_education_report.ditamap) · [DITA topics](ukraine-education-industry-report/ukraine_education_report_topics.dita) · [DocBook 5 XML](ukraine-education-industry-report/ukraine_education_report_docbook.xml)
-
-*Research completed in October 2021. Findings reflect the market conditions at that time.*
+| Area | Tools |
+|---|---|
+| Structured authoring | DITA Open Toolkit 4.4.1 · DocBook 5.0 · `xmllint` (XML validation) |
+| API documentation | OpenAPI 3.1 · YAML and JSON · Redocly CLI |
+| Version control and publishing | GitHub · GitHub Pages · Markdown |
+| Authoring and review | Microsoft Word · Google Docs · Adobe Acrobat |
+| AI tools | ChatGPT · Claude (with human verification) |
 
 ---
 
 <a id="portfolio-learning-development"></a>
 
-## Part 2: Learning and Development
+## Learning and development
 
-### 1. York English School (YES) — Executive Training & B2B Learning Solutions
+My learning and development work is being moved to its own portfolio. Until then, it is available here:
 
-Co-founding and academically directing a premium English-language training business serving senior executives of major Ukrainian organisations, their families and leading business owners.
-
-I led client consultation, language and needs assessment, and bespoke programme design aligned with clients' business objectives and professional goals.
-
-The project illustrates the connection between stakeholder engagement, performance needs, tailored learning solutions and academic leadership.
-
-**Skills:** B2B training needs analysis, executive stakeholder engagement, bespoke learning programme design, solution presentation, educational leadership.
-
-[Explore the York English School project](learning-development/york-english-school/)
-
-### 2. O'Key English Schools — Academic Leadership, Learning Design & Quality Assurance
-
-Co-founding and academically directing a six-location English-language school network in the Kyiv region.
-
-I designed integrated learner pathways, established placement and progression assessments, and introduced a structured teacher observation and professional-development programme.
-
-The project demonstrates the development of consistent academic standards, curriculum architecture and quality-assurance practices across multiple locations.
-
-**Skills:** Curriculum architecture, assessment design, training needs analysis, teacher development, academic quality assurance, multi-site leadership.
-
-[Explore the O'Key English Schools project](learning-development/okey-english-schools/)
-
-### 3. Instructional Design & Articulate Rise 360
-
-A collection of instructional design and e-learning materials demonstrating how learning needs are translated into structured, engaging learning experiences.
-
-The work includes a needs-led, ten-week learning programme developed from diagnostic evidence, with analyses using ADDIE and Action Mapping to examine instructional decisions and performance goals.
-
-Articulate Rise 360 samples cover AI-related judgement, effective one-to-one meetings and DISC. They demonstrate scenario-based learning, assessment design, accessibility considerations, SCORM publishing and LMS testing.
-
-Selected Cambridge DELTA programme-design evidence provides additional insight into the foundations of my instructional practice.
-
-**Skills:** Instructional design, learning needs analysis, curriculum planning, ADDIE, Action Mapping, Articulate Rise 360, scenario-based learning, assessment design, SCORM and LMS publishing.
-
-[Learning programme design and analysis](learning-customer-education/) · [Articulate Rise 360 samples](learning-customer-education/articulate-rise/) · [Rise 360 samples overview PDF](learning-customer-education/articulate-rise/articulate-rise-samples-overview.pdf) · [DELTA source evidence](learning-customer-education/source-evidence/)
-
-### 4. AI-Assisted Video Production & Microlearning
-
-**Before You Paste It Into AI**
-
-A complete multimedia production project demonstrating the development of a workplace AI-safety microlearning experience.
-
-The production process progresses from visual storyboard and narration script through AI-generated voiceover and a narrated video prototype to a final speaking-avatar video.
-
-The project combines instructional design, video production, AI-generated narration, avatar integration, multimedia editing and quality assurance.
-
-Its central learning message introduces a practical three-step check before sharing workplace information with an AI tool: **Pause → Check → Decide**.
-
-**Skills:** Video production, instructional design, microlearning, scriptwriting, AI-generated narration, speaking-avatar production, multimedia editing, quality assurance.
-
-**[Watch the final speaking-avatar video](https://youtu.be/4hN1lBBDsKQ)** · [Watch the narrated video prototype](https://youtu.be/nRUwWVvjX4o) · [Explore the production process and materials](learning-customer-education/before-you-paste-it-into-ai/)
-
-### 5. Academic Editing & Editorial Quality Assurance
-
-An anonymised sample from an ongoing four-year collaboration on a three-paper doctoral thesis.
-
-The work involves substantive editing of academic English, argument clarity, cohesion, terminology, APA 7 citation checks and constructive queries to the researcher.
-
-It demonstrates the ability to improve complex academic communication while preserving the author's intended meaning, disciplinary terminology and academic ownership.
-
-The portfolio includes an annotated editing sample, an explanatory document and a tracked-changes version.
-
-**Skills:** Substantive editing, academic English, citation quality assurance, editorial judgement, author collaboration.
-
-[Project overview](academic-editing/) · [Annotated sample PDF](academic-editing/academic-editing-annotated-sample.pdf) · [Editing explainer](academic-editing/academic-editing-explainer.pdf) · [Tracked changes DOCX](academic-editing/academic-editing-tracked-changes.docx)
-
+- [York English School: executive and B2B training](learning-development/york-english-school/)
+- [O'Key English Schools: curriculum, assessment and teacher development](learning-development/okey-english-schools/)
+- [Instructional design and Articulate Rise 360 e-learning](learning-customer-education/)
+- [AI-assisted video and microlearning: Before You Paste It Into AI](learning-customer-education/before-you-paste-it-into-ai/)
